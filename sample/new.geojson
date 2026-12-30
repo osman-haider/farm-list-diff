@@ -1,0 +1,131 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "F-001"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.7,
+       4.5
+      ],
+      [
+       -75.699,
+       4.5
+      ],
+      [
+       -75.699,
+       4.501
+      ],
+      [
+       -75.7,
+       4.501
+      ],
+      [
+       -75.7,
+       4.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "F-002"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.71,
+       4.51
+      ],
+      [
+       -75.7084,
+       4.51
+      ],
+      [
+       -75.7084,
+       4.5116
+      ],
+      [
+       -75.71,
+       4.5116
+      ],
+      [
+       -75.71,
+       4.51
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "F-003"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.52,
+     -75.72
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "F-104"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.73,
+       4.53
+      ],
+      [
+       -75.729,
+       4.53
+      ],
+      [
+       -75.729,
+       4.531000000000001
+      ],
+      [
+       -75.73,
+       4.531000000000001
+      ],
+      [
+       -75.73,
+       4.53
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "F-006",
+    "area_ha": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.75,
+     4.55
+    ]
+   }
+  }
+ ]
+}
